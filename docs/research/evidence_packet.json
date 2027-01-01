@@ -1,0 +1,8 @@
+{
+  "concept_id": 16,
+  "concept_name": "Preference Optimization Lab",
+  "disagreements": [],
+  "evidence": [],
+  "notes": "Implementation only. Describe proposed tests and design choices. No external findings.",
+  "scope": "implementation"
+}

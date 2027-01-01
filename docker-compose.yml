@@ -1,0 +1,9 @@
+services:
+  preference-optimization-lab:
+    build: .
+    ports: ["8080:8080"]
+    environment:
+      PREFERENCE_OPTIMIZATION_LAB_CONFIG: /app/config/development.toml
+      PREFERENCE_OPTIMIZATION_LAB_HTTP__HOST: 0.0.0.0
+    volumes:
+      - ./var:/app/var

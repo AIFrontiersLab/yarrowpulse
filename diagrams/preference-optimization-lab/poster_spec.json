@@ -1,0 +1,68 @@
+{
+  "boxes": [
+    {
+      "detail": "Gathers real-time user feedback and preferences.",
+      "id": "b1",
+      "label": "1. User Feedback Collector"
+    },
+    {
+      "detail": "Processes feedback to generate preference scores.",
+      "id": "b2",
+      "label": "2. Preference Processor"
+    },
+    {
+      "detail": "Adjusts model parameters based on preference scores.",
+      "id": "b3",
+      "label": "3. Model Adapter"
+    },
+    {
+      "detail": "Stores adaptation results and prepares them for dispatch.",
+      "id": "b4",
+      "label": "4. Result/Outbox Storage"
+    },
+    {
+      "detail": "Ensures at-least-once delivery of adaptation results.",
+      "id": "b5",
+      "label": "5. Dispatcher"
+    }
+  ],
+  "flows": [
+    {
+      "from": "b1",
+      "label": "Collect Feedback",
+      "to": "b2"
+    },
+    {
+      "from": "b2",
+      "label": "Generate Preference Scores",
+      "to": "b3"
+    },
+    {
+      "from": "b3",
+      "label": "Update Model Parameters",
+      "to": "b4"
+    },
+    {
+      "from": "b4",
+      "label": "Store Results",
+      "to": "b5"
+    },
+    {
+      "from": "b5",
+      "label": "Dispatch Results",
+      "to": "b1"
+    },
+    {
+      "from": "b5",
+      "label": "Delivery Acknowledgement",
+      "to": "b4"
+    },
+    {
+      "from": "b5",
+      "label": "Retry After Disconnect",
+      "to": "b3"
+    }
+  ],
+  "subtitle": "One concept. One tested architecture. Human review before publication.",
+  "title": "Preference Optimization Lab"
+}

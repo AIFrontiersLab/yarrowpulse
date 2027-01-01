@@ -1,0 +1,14 @@
+flowchart LR
+  b1["1. User Feedback Collector"]
+  b2["2. Preference Processor"]
+  b3["3. Model Adapter"]
+  b4["4. Result/Outbox Storage"]
+  b5["5. Dispatcher"]
+  b1 -->|Collect Feedback| b2
+  b2 -->|Generate Preference Scores| b3
+  b3 -->|Update Model Parameters| b4
+  b4 -->|Store Results| b5
+  b5 -->|Dispatch Results| b1
+  b5 -->|Delivery Acknowledgement| b4
+  b5 -->|Retry After Disconnect| b3
+

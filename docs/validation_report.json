@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "check": "pytest",
+      "detail": "edition tests",
+      "ok": true
+    },
+    {
+      "check": "readme_present",
+      "detail": "edition README",
+      "ok": true
+    },
+    {
+      "check": "pipeline_present",
+      "detail": "pipeline module",
+      "ok": true
+    },
+    {
+      "check": "no_infra_leak",
+      "detail": "clean",
+      "ok": true
+    },
+    {
+      "check": "recovery_and_domain_tests",
+      "detail": "test_recovery, test_rollback",
+      "ok": true
+    },
+    {
+      "check": "project_scale",
+      "detail": "298 generated files",
+      "ok": true
+    },
+    {
+      "check": "evidence_packet",
+      "detail": "implementation and tests only, no external sources",
+      "ok": true
+    },
+    {
+      "check": "architecture_boxes",
+      "detail": "5 boxes",
+      "ok": true
+    },
+    {
+      "check": "peer_review_disclosed",
+      "detail": "No independent AI review. Human review pending",
+      "ok": true
+    },
+    {
+      "check": "post_technical_signal",
+      "detail": "linkedin technical cues",
+      "ok": true
+    }
+  ],
+  "concept_id": 16,
+  "edition": "preference-optimization-lab",
+  "ok": true,
+  "pytest": {
+    "ok": true,
+    "passed_count": 254,
+    "passed_examples": [
+      "test_missing_evidence_abstains",
+      "test_recovery",
+      "test_rollback"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": ".........................sss............................................ [ 28%]\n........................................................................ [ 56%]\n........................................................................ [ 84%]\n.........................................                                [100%]\n"
+  }
+}

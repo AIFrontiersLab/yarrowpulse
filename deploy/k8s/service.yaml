@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: preference-optimization-lab
+  namespace: preference-optimization-lab
+spec:
+  selector: {app.kubernetes.io/name: preference-optimization-lab}
+  ports: [{port: 80, targetPort: 8080}]
